@@ -9,7 +9,7 @@ Vision or sound wave attributes.
    Then we can help robots in the factory to work like workers and correct the quality automatically.
 Actually the problem is different machines and robots belong to many providers and they did not provide
 API to get the parameters of the robots. So computer visions can be another ways to get the data of robots
-And helping to control robots to finish the jobs perfectlly.
+And helping to control robots to finish the jobs perfectly.
 
    Linear regression and tensorflow (n-dimensions solutions) can be the photos to collect a true identifier
 solution that we say it Computer Vision.  
