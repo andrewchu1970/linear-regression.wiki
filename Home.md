@@ -15,5 +15,8 @@ And helping to control robots to finish the jobs perfectly.
 solution that we say it Computer Vision.  
 
    Maybe in the mathematics the linear regression is basic class in the University.
+   After CNN had 20 years to develop, the computer vision could be compared with GPS 
+and laser, heat trace for the automatically airplane , instead the human manual control.
+
 
 
