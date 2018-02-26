@@ -20,7 +20,7 @@ solution that we say it Computer Vision.
 and laser, heat tracking  for the automatically humanless  airplane , instead of 
 the human manual control.
 
-   But that is not intersting ways to research linear regression ,  even the face identification, it still
+   But that is not  ways to research linear regression ,  even the face identification, it still
 like a little baby when we know that since laughing , crying,  being angry , is truly action for a human, 
 If the computer vision can not tell the difference between web Cam video playing content ,the functional 
 Programing is more important then the image training with different angels automatically.
