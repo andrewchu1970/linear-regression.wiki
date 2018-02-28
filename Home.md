@@ -12,11 +12,8 @@ API to get the parameters of the robots. So computer visions can be another ways
 And helping to control robots to finish the jobs perfectly.
 
    Linear regression and tensorflow (n-dimensions solutions) can be the photos to collect a true identifier
-solution that we say it Computer Vision.  
-
-   Maybe in the mathematics the linear regression is basic class in the University.
-  
-   After CNN had 20 years to develop, the computer vision could be compared with GPS 
+solution that we say it Computer Vision.  Maybe in the mathematics the linear regression is basic class 
+in the University.  After CNN had 20 years to develop, the computer vision could be compared with GPS 
 and laser, heat tracking  for the automatically humanless  airplane , instead of 
 the human manual control.
 
