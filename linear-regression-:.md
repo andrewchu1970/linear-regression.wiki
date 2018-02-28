@@ -1,5 +1,4 @@
-linear regression :
-  
+
    When we talk about AI , it means  to use big data with statistics to create a funtion y=f(x) ,
 then we can indicate the test sample will locate . Especially tensorflow can provide 
 n-dimensions solutions to fit CNN pool just like Computer  Vision or sound wave attributes. Then we can 
