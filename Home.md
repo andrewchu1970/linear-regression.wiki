@@ -22,9 +22,6 @@ the human manual control.
 
    But that is not  ways to research linear regression ,  even the face identification, it still
 like a little baby when we know that since laughing , crying,  being angry , is truly action for a human, 
-If the computer vision can not tell the difference between web Cam video playing content ,the functional 
-Programing is more important then the image training with different angels automatically.
-
-
+If the computer vision can not tell the difference between web Cam video playing content.
 
 
